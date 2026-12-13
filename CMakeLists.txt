@@ -11,7 +11,8 @@ add_library(core src/ticker.cpp src/ticker_store.cpp
         include/command_handler.hpp
         src/command_handler.cpp
         include/socket.hpp
-        src/socket.cpp)
+        src/socket.cpp
+        src/client.cpp)
 target_include_directories(core PUBLIC include)
 
 add_executable(server src/main.cpp)
